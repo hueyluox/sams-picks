@@ -1,0 +1,5 @@
+# 默认拒绝：所有本地采集证据、脚本与过程文档留在本地，严禁误传公开仓库
+*
+!.gitignore
+!.nojekyll
+!index.html
